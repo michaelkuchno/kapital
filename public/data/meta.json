@@ -1,8 +1,9 @@
 {
- "updatedAt": "2026-12-12T09:21:40.567Z",
- "lastTradingDay": "2026-12-11",
+ "updatedAt": "2026-12-15T13:57:42.245Z",
+ "lastTradingDay": "2026-12-14",
  "errors": [
-  "offer: OTS: offer fields not found"
+  "offer: OTS: offer fields not found",
+  "knf: fetch failed"
  ],
  "files": 21
 }
