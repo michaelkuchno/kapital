@@ -1,7 +1,8 @@
 {
- "updatedAt": "2026-12-31T23:24:00.462Z",
+ "updatedAt": "2027-01-01T23:22:06.243Z",
  "lastTradingDay": "2026-12-30",
  "errors": [
+  "cpi: The operation was aborted due to timeout",
   "offer: OTS: offer fields not found",
   "knf: fetch failed"
  ],
